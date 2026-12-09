@@ -1,4 +1,4 @@
-Make it easy to monitor menstrual cycles and apply natural methods. Billings. Symptothermy. FertilityCare
+Make it easy to monitor menstrual cycles and apply natural methods.
 
 ### Features:
 

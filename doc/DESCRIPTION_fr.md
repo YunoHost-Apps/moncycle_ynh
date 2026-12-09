@@ -1,4 +1,4 @@
-Rendre facile le suivi des cycles menstruels et l’application des méthodes naturelles. Billings . Symptothermie . FertilityCare
+Rendre facile le suivi des cycles menstruels et l’application des méthodes naturelles.
 
 ### Caractéristiques :
 
