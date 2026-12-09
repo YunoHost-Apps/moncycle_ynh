@@ -43,7 +43,7 @@ ram.runtime = "50M"
 [resources]
         [resources.sources.main]
         url = "https://github.com/moncycle-app/backend-api-web-app/archive/2c14d712156c803244c10d14b90206721e678818.zip"
-        sha256 = "f4187ca4575e0d4ec8881239c5a4cc1168125f5ecc5bb9bac89f29d0c3ba1696"
+        sha256 = "c3173a297fde11f26539d2ef7b8121a047ba7fed39b0cff6e9f988e2388bbfcc"
         autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
