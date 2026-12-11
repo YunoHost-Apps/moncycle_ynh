@@ -17,8 +17,16 @@ code = "https://github.com/moncycle-app/backend-api-web-app"
 
 [antifeatures]
 # This flag has been collectively discussed and agreed upon, it shall not be removed without collective review
-arbitrary-limitations.en = "This app promotes and links to methods and conservative organizations, some of which received funding from a known far-right reactionary person. These methods' efficiencies have not been scientifically demonstrated. Be cautious when using it, be wary of the political agenda of the persons promoting them."
-arbitrary-limitations.fr = "Cette app promeut et fait référence à des méthodes et des organisations conservatives, dont certaines ont reçu des financements d'une personne reconnue réactionnaire d'extrême droite. Les efficacités de ces méthodes n'ont pas été reconnues scientifiquement. Faites preuve de prudence en utilisant l'app, faites attention à l'agenda politique des personnes promouvant ces méthodes."
+arbitrary-limitations.en = """
+This app presents two potential issues that some YunoHost contributors think you should be made aware of: 
+* it promotes a method that clinical trials seem to invalidate, so be careful in particular as far as pregnancy is concerned.
+* it promotes (paid) services from third party instructors, with financial links with conservative organizations, some of which received funding from a known far-right reactionary individual.
+"""
+arbitrary-limitations.fr = """
+Cette application présente deux potientiels problèmes que certaines personnes contribuant à YunoHost pensent que vous devriez être prévenues : 
+* elle promeut une méthode dont des essais cliniques semblent invalider le succès, soyez donc vigilantes en particulier quand il s'agit de grossesse.
+* elle promeut des services (payants) d'instructeurs tiers, avec des liens financiers avec des organisations conservatrices, certaines ayant reçu des financements d'un individu réactionnaire de l'extrême droite.
+"""
 
 [integration]
 yunohost = ">= 12.0.9"
