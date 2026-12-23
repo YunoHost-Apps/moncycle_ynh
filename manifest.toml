@@ -5,7 +5,7 @@ name = "Moncycle"
 description.en = "Menstrual cycle follow-up for natural family planning"
 description.fr = "Suivi de cycle pour les méthodes naturelles de régulation de naissance"
 
-version = "14~ynh5"
+version = "16~ynh1"
 
 maintainers = ["Raoul de Limezy"]
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/moncycle-app/backend-api-web-app/archive/2c14d712156c803244c10d14b90206721e678818.zip"
-        sha256 = "c3173a297fde11f26539d2ef7b8121a047ba7fed39b0cff6e9f988e2388bbfcc"
+        url = "https://github.com/moncycle-app/backend-api-web-app/archive/refs/tags/v16.tar.gz"
+        sha256 = "66aebfefbdc23bea9ebc9915374f492dc05a03d833d624c93d079380c8857a1c"
         autoupdate.strategy = "latest_github_release"
 
     [resources.system_user]
